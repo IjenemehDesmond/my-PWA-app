@@ -1,0 +1,19 @@
+[
+  {
+    "flag": "https://flagcdn.com/w320/fr.png",
+    "choices": ["France", "Germany", "Italy", "Netherlands"],
+    "answer": "France"
+  },
+  {
+    "flag": "https://flagcdn.com/w320/jp.png",
+    "choices": ["Japan", "China", "South Korea", "Vietnam"],
+    "answer": "Japan"
+  },
+  {
+    "flag": "https://flagcdn.com/w320/br.png",
+    "choices": ["Brazil", "Argentina", "Mexico", "Portugal"],
+    "answer": "Brazil"
+  }
+
+]
+
